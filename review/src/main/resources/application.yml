@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:reviewdb;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+product:
+  url: http://localhost:8081
+
+user:
+  url: http://localhost:8082
+
+jwt:
+  secret: change_this_dev_secret
+redis:
+  host: localhost
+  port: 6379
